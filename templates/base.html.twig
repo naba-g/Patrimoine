@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class=" js csstransitions">
+
+
+
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+    <style type="text/css">
+        @charset "UTF-8";
+        [ng\:cloak], [ng-cloak], [data-ng-cloak], [x-ng-cloak], .ng-cloak, .x-ng-cloak, .ng-hide:not(.ng-hide-animate) {
+            display: none !important;
+        }
+
+        ng\:form {
+            display: block;
+        }
+
+        .ng-animate-shim {
+            visibility: hidden;
+        }
+
+        .ng-anchor {
+            position: absolute;
+        }</style>
+    <!--=============== basic  ===============-->
+    <meta charset="UTF-8">
+    <title>MPPEEP - MINISTERE DU PATRIMOINE DU PORTEFEUILLE DE L'ETAT ET DES ENTREPRISES PUBLIQUES</title>
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta http-equiv="Permissions-Policy" content="">
+    <!--=============== css  ===============-->
+    <link type="text/css" rel="stylesheet" href="{{ asset("plugins.css")}}">
+    <link type="text/css" rel="stylesheet" href="{{ asset("style_002.css")}}">
+    <link type="text/css" rel="stylesheet" href="{{ asset("color.css")}}">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!--=============== favicons ===============-->
+    <link rel="shortcut icon" href="https://patrimoine.gouv.ci/images/favicon.ico">
+    <!-- Start WOWSlider.com HEAD section -->
+    <link rel="stylesheet" type="text/css" href="{{ asset("style.css")}}">
+    <script type="text/javascript" src="{{ asset("jquery.js")}}"></script>
+    <!-- End WOWSlider.com HEAD section -->
+    <!-- <script
+       src='//fw-cdn.com/3142327/3105022.js'
+       chat='true'>
+       </script> -->
+    <script type="text/javascript" src="{{ asset("jquery.min.js")}}"></script>
+    <script type="text/javascript" src="{{ asset("angular.min.js")}}"></script>
+    <script type="text/javascript" src="{{ asset("membre.js")}}"></script>
+    <script type="text/javascript" src="{{ asset("controllerconfig.js")}}"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+</head>
+
+
+
+<body ng-app="budget" ng-controller="membre" ng-init="Initialise(); locale = 'fr'" class="ng-scope">
+<div id="wowslider_engine" style="position: absolute; left: -1000px; top: -1000px; opacity: 0.1;"><a href="http://wowslider.com/">wowslider.com</a></div>
+<!-- main start  -->
+<div id="main">
+    <!-- progress-bar  -->
+    <div class="progress-bar-wrap">
+        <div class="progress-bar color-bg" style="width: 0%;"></div>
+    </div>
+    <!-- progress-bar end -->
+    <!-- header -->
+    <header class="main-header">
+        <!-- top bar -->
+        <div class="top-bar fl-wrap">
+            <div class="container">
+                <div class="date-holder" ng-init="initialiseShowingViewNumber()">
+                    <i class="fa fa-eye "></i>
+                    <span class="mr-3" style="margin-right: 17px;">
+                     2 013 667
+                     Vues                        </span>
+                </div>
+                <ul class="topbar-social">
+                    <li style="margin-right: 3rem;">
+                        <!-- <a href="#" class="" style="background-color: rgba(0, 0, 0, 0.59);font-weight: bold;"> -->
+                        <a href="#" class=" " style="background-color: rgb(40 167 69);font-weight: bold;" title="Basculer en Anglais! " onclick="event.preventDefault(); document.getElementById('lang-form').submit();"> <img src="fichiers1/drapeau_anglais.jpg" class="img-fluid rounded" width="40" style=" height: " 30px"";=""></a>
+                        <form id="lang-form" action="app/gestion_du_multilingue/traitement.php" method="POST" style="display: none;" class="ng-pristine ng-valid"></form>
+                        <!-- </a> -->
+                    </li>
+                    <li><a href="https://www.facebook.com/MinistereduBudgetCI?ref=hl" title="Facebook" target="_blank" style="background-color: #3b5998;"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.youtube.com/channel/UCxOg9Dbsslo3RGJDj696NWw" title="Youtube" target="_blank" style="background-color: #c4302b;"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://patrimoine.gouv.ci/contact-contacts.html" title="Contacts" target="_blank"><i class="fa fa-envelope"></i></a></li>
+                    <li style="margin-left: 3rem;position: relative;bottom: 20px;" class="mr-3"><img src="{{ asset("armoiries_officiels_002.png")}}" width="70" alt=""></li>
+                </ul>
+            </div>
+        </div>
+        <!-- top bar end -->
+        <!-- Menu -->
+        <!-- bare de navigation -->
+        <div class="header-inner fl-wrap">
+            <div class="container">
+                <!-- logo holder  -->
+                <a href="https://patrimoine.gouv.ci/accueil.html" class="logo-holder" style="width: 60px; height: 40px;"><img src="{{ asset("mppeep1.png")}}" alt="" style="
+                     margin-top: -60px; width: 360px; height: auto;"></a>
+                <!-- logo holder end -->
+                <!-- <div class="search_btn htact show_search-btn"><i class="far fa-search"></i> <span class="header-tooltip" style="color: black"></span></div> -->
+                <!-- header-search-wrap -->
+                <div class="header-search-wrap novis_sarch">
+                    <div class="widget-inner">
+                        <form action="" class="ng-pristine ng-valid">
+                            <input name="se" id="se" type="text" class="search" placeholder="La date de début doit être inférieure à la date de fin !..." style="color: black">
+                            <button class="search-submit" id="submit_btn"><i class="fa fa-search transition"></i> </button>
+                        </form>
+                    </div>
+                </div>
+                <!-- header-search-wrap end -->
+                <!-- header-cart_wrap  -->
+                <!-- header-cart_wrap end  -->
+                <!-- nav-button-wrap-->
+                <div class="nav-button-wrap">
+                    <div class="nav-button">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <!-- nav-button-wrap end-->
+                <!--  navigation -->
+                {% block navigation %}{% endblock %}
+                <!-- navigation  end -->
+
+            </div>
+        </div>
+        <!-- Menu end -->
+    </header>
+    <!-- header end  -->
+    <!-- wrapper -->
+    <div id="wrapper">
+
+        <!-- content    -->
+        {% block content %}{% endblock %}
+
+        <!-- Main end -->
+
+        <!-- bannière -->
+        <!--debut bannière  -->
+        <!-- section -->
+        {% block banner %}
+            {{ include("layout/banner/banner.html.twig") }}
+        {% endblock %}
+        <!-- fin bannière -->
+        <!-- bannière end -->
+        <!-- content  end-->
+        <!-- footer -->
+        <!-- debut pied de page -->
+        {% block footer %}
+            {{ include("layout/footer/footer.html.twig") }}
+        {% endblock %}
+        <!-- footer end-->
+        <!-- footer end -->
+
+
+        <!--=============== scripts  ===============-->
+        <script src="{{ asset("jquery.min.js")}}"></script>
+        <script src="{{ asset("plugins.js")}}"></script>
+        <script src="{{ asset("scripts.js")}}"></script>
+    </div>
+</div>
+</body>
+</html>

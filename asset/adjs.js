@@ -1,0 +1,5 @@
+var phpadsbanner = '';
+
+phpadsbanner += '<'+'a href=\'https://banniere.gouv.ci/adclick.php?bannerid=1171&amp;zoneid=2&amp;source=&amp;dest=https%3A%2F%2Fwww.gouv.ci%2F\' target=\'_blank\' onMouseOver="self.status=\'2025 : Bienvenue sur le site officiel du Gouvernement de Côte d’Ivoire\'; return true;" onMouseOut="self.status=\'\';return true;"><'+'img src=\'https://banniere.gouv.ci/adimage.php?filename=minibanniereechangegouvci-01.jpg&amp;contenttype=jpeg\' width=\'468\' height=\'90\' alt=\'2025 : Bienvenue sur le site officiel du Gouvernement de Côte d’Ivoire\' title=\'2025 : Bienvenue sur le site officiel du Gouvernement de Côte d’Ivoire\' border=\'0\'><'+'/a><'+'div id="beacon_1171" style="position: absolute; left: 0px; top: 0px; visibility: hidden;"><'+'img src=\'https://banniere.gouv.ci/adlog.php?bannerid=1171&amp;clientid=3&amp;zoneid=2&amp;source=&amp;block=0&amp;capping=0&amp;cb=662848b016eeb854dbe6d3f2f5b6536c\' width=\'0\' height=\'0\' alt=\'\' style=\'width: 0px; height: 0px;\'><'+'/div>';
+
+document.write(phpadsbanner);
